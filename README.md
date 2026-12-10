@@ -24,7 +24,7 @@ Three.js:
 npm install @xgrids-sdk/lcc-sdk-three
 ```
 
-Cesium.js:
+CesiumJS:
 
 ```bash
 npm install @xgrids-sdk/lcc-sdk-cesium
