@@ -57,6 +57,16 @@ See [Releases](https://github.com/xgrids/LCC-Web-SDK/releases) for what changed 
 - Request verification for meta.lcc links that carry tokens
 - WebXR / WebGL / WebGPU
 
+## Open-Source Viewers
+
+The following two open-source viewers are built on LCC Web SDK. They show how the SDK is used in a real project and can serve as a reference for integration.
+
+| Engine | Project |
+|---|---|
+| Three.js | [lcc-viewer-for-three](https://github.com/xgrids/lcc-viewer-for-three) |
+| CesiumJS | [lcc-viewer-for-cesium](https://github.com/xgrids/lcc-viewer-for-cesium) |
+
+
 ## Documentation
 
 See the [LCC Web SDK documentation](https://docs.xgrids.com/en-us/07-plugin-sdk/03-web/latest/001-introduction.html) for details.
