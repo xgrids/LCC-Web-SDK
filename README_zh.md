@@ -40,6 +40,15 @@ npm install @xgrids-sdk/lcc-sdk-cesium
 
 各版本的更新内容请查看 [Releases](https://github.com/xgrids/LCC-Web-SDK/releases)。
 
+## 开源 Viewer
+
+以下两个开源 Viewer 基于 LCC Web SDK 开发，演示了 SDK 在实际项目中的用法，可以作为接入参考。
+
+| 引擎 | 项目 |
+|---|---|
+| Three.js | [lcc-viewer-for-three](https://github.com/xgrids/lcc-viewer-for-three) |
+| CesiumJS | [lcc-viewer-for-cesium](https://github.com/xgrids/lcc-viewer-for-cesium) |
+
 ## 特性
 
 - 借助 LCC2 的高压缩率，支持十亿级高斯的大规模真实场景
