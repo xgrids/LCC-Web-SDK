@@ -34,6 +34,8 @@ LCC Web SDK 是 XGRIDS（其域创新）官方推出的 3DGS（3D Gaussian Splat
 
 ## 安装
 
+### 安装 SDK
+
 根据使用的引擎安装对应的包。
 
 Three.js：
@@ -48,13 +50,17 @@ CesiumJS：
 npm install @xgrids-sdk/lcc-sdk-cesium
 ```
 
+### 快速创建示例项目
+
+使用脚手架快速创建一个基于 Three.js 或 CesiumJS 的 LCC Viewer 示例项目：
+
+```bash
+npm create @xgrids-sdk/lcc-viewer@latest
+```
+
 ## 文档
 
-完整的接入说明和 API 参考请查阅 [LCC Web SDK 文档](https://docs.xgrids.com/zh-cn/07-plugin-sdk/03-web/latest/001-introduction.html)。
-
-## 版本发布
-
-各版本更新内容见 [Releases](https://github.com/xgrids/LCC-Web-SDK/releases)。
+完整的接入说明和 API 参考请查阅 [LCC Web SDK 文档](https://docs.xgrids.com/zh-cn/07-plugin-sdk/03-web/latest/001-introduction.html)，各版本更新内容见 [Releases](https://github.com/xgrids/LCC-Web-SDK/releases)。
 
 ## 示例 Viewer
 
