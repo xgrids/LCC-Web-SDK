@@ -34,6 +34,8 @@ LCC Web SDK is the official 3DGS (3D Gaussian Splatting) development kit for the
 
 ## Installation
 
+### Install the SDK
+
 Install the package that matches your rendering engine.
 
 Three.js:
@@ -48,13 +50,17 @@ CesiumJS:
 npm install @xgrids-sdk/lcc-sdk-cesium
 ```
 
+### Quick start with a sample project
+
+Use the scaffold to quickly create a sample LCC Viewer project built on Three.js or CesiumJS:
+
+```bash
+npm create @xgrids-sdk/lcc-viewer@latest
+```
+
 ## Documentation
 
-See the [LCC Web SDK documentation](https://docs.xgrids.com/en-us/07-plugin-sdk/03-web/latest/001-introduction.html) for integration guides and the API reference.
-
-## Releases
-
-See [Releases](https://github.com/xgrids/LCC-Web-SDK/releases) for what changed in each version.
+See the [LCC Web SDK documentation](https://docs.xgrids.com/en-us/07-plugin-sdk/03-web/latest/001-introduction.html) for integration guides and the API reference. For what changed in each version, see [Releases](https://github.com/xgrids/LCC-Web-SDK/releases).
 
 ## Sample Viewers
 
